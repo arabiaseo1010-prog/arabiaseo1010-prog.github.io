@@ -97,12 +97,32 @@
     {
         "path": "/authors/jorge-s-joyner/index.html",
         "type": "file",
-        "md5": "9a989809ef6077615d05049726354458"
+        "md5": "9d0be27f80a2d8afd7f3a7d92a93053a"
+    },
+    {
+        "path": "authors/jorge-s-joyner/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/jorge-s-joyner/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/jorge-s-joyner/page/2/index.html",
+        "type": "file",
+        "md5": "a7ea222ec2b00a9e3e0af5329f95df9a"
     },
     {
         "path": "brass-hardware-library-ladders-elegant-details-and-reliable-functionality-for-timeless-libraries.html",
         "type": "file",
-        "md5": "2c0edf2b90bf1a60754c285d37a585b8"
+        "md5": "fd419e199604e8bedf5a28134085e386"
+    },
+    {
+        "path": "brass-hardware-library-ladders-elegant-rolling-ladder-designs-with-timeless-brass-details.html",
+        "type": "file",
+        "md5": "9fe200e1e09056f39533289ab406454e"
     },
     {
         "path": "contact-us.html",
@@ -112,47 +132,77 @@
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "671c8c27eaf4b7c27e4d8ce2eb4a7de9"
+        "md5": "7a59c1eeca919ded584f6867bfbd1e3a"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "0bc4292c35bfd4b5dedd18f020f4538f"
+        "md5": "b79c994e30c5d3bb070cdb7bb98c19c0"
+    },
+    {
+        "path": "glass-door-wooden-bookcases-elegant-book-storage-with-timeless-protection-and-style.html",
+        "type": "file",
+        "md5": "21610ee2e19dab49bba32da96a565369"
     },
     {
         "path": "glass-door-wooden-bookcases-elegant-storage-and-timeless-protection-for-home-libraries.html",
         "type": "file",
-        "md5": "515bb362e7de5dd150faab610760d4f0"
+        "md5": "49c39eeaa49d2b762c71d6f85ce4e842"
     },
     {
         "path": "high-back-wingback-reading-chairs-classic-comfort-and-elegant-seating-for-reading-spaces.html",
         "type": "file",
-        "md5": "a555b6e7f6cf754c89ecb22d5433e904"
+        "md5": "2eae5b1647435387a9202a63a35b8ed1"
+    },
+    {
+        "path": "high-back-wingback-reading-chairs-supportive-and-elegant-seating-for-classic-reading-rooms.html",
+        "type": "file",
+        "md5": "b62187d8a6b6b5b0d73d9de325b6f408"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "b35777e302ba67b0b04664d7311b5b2a"
+        "md5": "7fcd4f638388d9f2330c22d039f6d230"
+    },
+    {
+        "path": "leather-reading-armchairs-elegant-and-comfortable-seating-for-refined-reading-spaces.html",
+        "type": "file",
+        "md5": "9011b3af5c18c69a01a256bb2a4ca7bd"
     },
     {
         "path": "leather-reading-armchairs-timeless-comfort-and-sophisticated-style-for-reading-spaces.html",
         "type": "file",
-        "md5": "35c1970699bb08c598693199ec8fdbd5"
+        "md5": "8b399027f64a7cf9e23bcd48e6ee19de"
     },
     {
         "path": "leather-top-study-desks-classic-elegance-and-practical-comfort-for-executive-workspaces.html",
         "type": "file",
-        "md5": "afa65197de3d79346ece7ab7f41a1643"
+        "md5": "34737d90cd7bf37d16ad2a38271dbe73"
+    },
+    {
+        "path": "leather-top-study-desks-refined-executive-furniture-for-elegant-and-productive-workspaces.html",
+        "type": "file",
+        "md5": "8fd45f97be69fad7ffb85f5c8040ef94"
     },
     {
         "path": "loft-sliding-ladders-smart-access-solutions-for-stylish-and-functional-loft-spaces.html",
         "type": "file",
-        "md5": "fe1a77b82959b6cab24ac5b4726a7e2d"
+        "md5": "36e3ceed71c06e23aa828b580242276b"
+    },
+    {
+        "path": "loft-sliding-ladders-space-saving-access-solutions-for-stylish-loft-interiors-and-home-libraries.html",
+        "type": "file",
+        "md5": "9ba2c30d7f3a6eabba07204874f10291"
     },
     {
         "path": "massive-oak-bookcases-durable-storage-and-timeless-elegance-for-classic-interiors.html",
         "type": "file",
-        "md5": "9f0fddf04feb7bfc6aabd9c03fb060cc"
+        "md5": "44535909327c78f2f776aee8100fd368"
+    },
+    {
+        "path": "massive-oak-bookcases-durable-wooden-storage-and-timeless-design-for-elegant-interiors.html",
+        "type": "file",
+        "md5": "5ffd250f8f8e8ed6f4a805e676649b2a"
     },
     {
         "path": "media",
@@ -700,6 +750,666 @@
         "md5": "fbf271824ab913149265dcb1af0a8c70"
     },
     {
+        "path": "media/posts/17",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/17/i-2026-12-17T191344.474.webp",
+        "type": "file",
+        "md5": "9a2ab13ec886e58c74117a6ffa643236"
+    },
+    {
+        "path": "/media/posts/17/i-2026-12-17T191354.411.webp",
+        "type": "file",
+        "md5": "42e7eab9135ff8f8b731af9eaee77efa"
+    },
+    {
+        "path": "media/posts/17/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-17T191344.474-md.webp",
+        "type": "file",
+        "md5": "dad332adf660aaaa2e19d7df2ca68c65"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-17T191344.474-sm.webp",
+        "type": "file",
+        "md5": "dad332adf660aaaa2e19d7df2ca68c65"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-17T191344.474-xs.webp",
+        "type": "file",
+        "md5": "7a79f3e523561299c6073633d90b86cc"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-17T191354.411-lg.webp",
+        "type": "file",
+        "md5": "28de157411ff00999de0a0520be51bb3"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-17T191354.411-md.webp",
+        "type": "file",
+        "md5": "28de157411ff00999de0a0520be51bb3"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-17T191354.411-sm.webp",
+        "type": "file",
+        "md5": "28de157411ff00999de0a0520be51bb3"
+    },
+    {
+        "path": "/media/posts/17/responsive/i-2026-12-17T191354.411-xs.webp",
+        "type": "file",
+        "md5": "fb9808211d3be53a8cf60c4e269a495a"
+    },
+    {
+        "path": "media/posts/18",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/i-2026-12-17T191626.751.webp",
+        "type": "file",
+        "md5": "6b94d4c5376042c174897e18acce0244"
+    },
+    {
+        "path": "/media/posts/18/i-2026-12-17T191637.138.webp",
+        "type": "file",
+        "md5": "adc7923229ed43024e091be198a1da31"
+    },
+    {
+        "path": "media/posts/18/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-17T191626.751-lg.webp",
+        "type": "file",
+        "md5": "001617759cd0a0e1a224d7c21159d292"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-17T191626.751-md.webp",
+        "type": "file",
+        "md5": "001617759cd0a0e1a224d7c21159d292"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-17T191626.751-sm.webp",
+        "type": "file",
+        "md5": "001617759cd0a0e1a224d7c21159d292"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-17T191626.751-xs.webp",
+        "type": "file",
+        "md5": "001617759cd0a0e1a224d7c21159d292"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-17T191637.138-md.webp",
+        "type": "file",
+        "md5": "3c721d4133ac0bc4bace463a6a6e04a8"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-17T191637.138-sm.webp",
+        "type": "file",
+        "md5": "3c721d4133ac0bc4bace463a6a6e04a8"
+    },
+    {
+        "path": "/media/posts/18/responsive/i-2026-12-17T191637.138-xs.webp",
+        "type": "file",
+        "md5": "3c721d4133ac0bc4bace463a6a6e04a8"
+    },
+    {
+        "path": "media/posts/19",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/i-2026-12-17T191850.088.webp",
+        "type": "file",
+        "md5": "4d90ba78e0fe4423152d7f9378909876"
+    },
+    {
+        "path": "/media/posts/19/i-2026-12-17T191855.857.webp",
+        "type": "file",
+        "md5": "314f583d2a84e40ea4691fac186abd74"
+    },
+    {
+        "path": "media/posts/19/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-17T191850.088-md.webp",
+        "type": "file",
+        "md5": "74722187f4af7ab04238c2cf3251ac96"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-17T191850.088-sm.webp",
+        "type": "file",
+        "md5": "74722187f4af7ab04238c2cf3251ac96"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-17T191850.088-xs.webp",
+        "type": "file",
+        "md5": "74722187f4af7ab04238c2cf3251ac96"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-17T191855.857-lg.webp",
+        "type": "file",
+        "md5": "e045ccec465c012eab0c38f6b8dc2bbe"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-17T191855.857-md.webp",
+        "type": "file",
+        "md5": "e045ccec465c012eab0c38f6b8dc2bbe"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-17T191855.857-sm.webp",
+        "type": "file",
+        "md5": "e045ccec465c012eab0c38f6b8dc2bbe"
+    },
+    {
+        "path": "/media/posts/19/responsive/i-2026-12-17T191855.857-xs.webp",
+        "type": "file",
+        "md5": "6021cfd2e16315c2b5245973c03b616b"
+    },
+    {
+        "path": "media/posts/20",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/20/i-2026-12-17T192252.235.webp",
+        "type": "file",
+        "md5": "a0663e0a3b6d615c72fc22841f74be59"
+    },
+    {
+        "path": "/media/posts/20/i-2026-12-17T192257.461.webp",
+        "type": "file",
+        "md5": "72d391b2ad6e80958a5c5563153bdedd"
+    },
+    {
+        "path": "media/posts/20/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/20/responsive/i-2026-12-17T192252.235-md.webp",
+        "type": "file",
+        "md5": "2123da6c0b2bb9a12953f4815c4a1169"
+    },
+    {
+        "path": "/media/posts/20/responsive/i-2026-12-17T192252.235-sm.webp",
+        "type": "file",
+        "md5": "2123da6c0b2bb9a12953f4815c4a1169"
+    },
+    {
+        "path": "/media/posts/20/responsive/i-2026-12-17T192252.235-xs.webp",
+        "type": "file",
+        "md5": "18975918a81d3fd6447ff51441532a67"
+    },
+    {
+        "path": "/media/posts/20/responsive/i-2026-12-17T192257.461-lg.webp",
+        "type": "file",
+        "md5": "4b92b3c6feb76268f4e1076dd0e8bca4"
+    },
+    {
+        "path": "/media/posts/20/responsive/i-2026-12-17T192257.461-md.webp",
+        "type": "file",
+        "md5": "4b92b3c6feb76268f4e1076dd0e8bca4"
+    },
+    {
+        "path": "/media/posts/20/responsive/i-2026-12-17T192257.461-sm.webp",
+        "type": "file",
+        "md5": "4b92b3c6feb76268f4e1076dd0e8bca4"
+    },
+    {
+        "path": "/media/posts/20/responsive/i-2026-12-17T192257.461-xs.webp",
+        "type": "file",
+        "md5": "c11b525350ab6f8d081b42a26624ab22"
+    },
+    {
+        "path": "media/posts/21",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/21/i-2026-12-17T192501.420.webp",
+        "type": "file",
+        "md5": "9aaf3ccd268f0aa092e9ec0749ef8f40"
+    },
+    {
+        "path": "/media/posts/21/i-2026-12-17T192510.764.webp",
+        "type": "file",
+        "md5": "bae0a1ebf2dd83971783c18280baeed4"
+    },
+    {
+        "path": "media/posts/21/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/21/responsive/i-2026-12-17T192501.420-md.webp",
+        "type": "file",
+        "md5": "97bc9ea396c8e293942271c5e24eb61c"
+    },
+    {
+        "path": "/media/posts/21/responsive/i-2026-12-17T192501.420-sm.webp",
+        "type": "file",
+        "md5": "97bc9ea396c8e293942271c5e24eb61c"
+    },
+    {
+        "path": "/media/posts/21/responsive/i-2026-12-17T192501.420-xs.webp",
+        "type": "file",
+        "md5": "6181d146127f4e628fb75eeac9093543"
+    },
+    {
+        "path": "/media/posts/21/responsive/i-2026-12-17T192510.764-lg.webp",
+        "type": "file",
+        "md5": "e88660654c5d87e513bf3c9fbd096fa0"
+    },
+    {
+        "path": "/media/posts/21/responsive/i-2026-12-17T192510.764-md.webp",
+        "type": "file",
+        "md5": "e88660654c5d87e513bf3c9fbd096fa0"
+    },
+    {
+        "path": "/media/posts/21/responsive/i-2026-12-17T192510.764-sm.webp",
+        "type": "file",
+        "md5": "e88660654c5d87e513bf3c9fbd096fa0"
+    },
+    {
+        "path": "/media/posts/21/responsive/i-2026-12-17T192510.764-xs.webp",
+        "type": "file",
+        "md5": "29416a795a2c31d4296540d937a9f924"
+    },
+    {
+        "path": "media/posts/22",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/22/i-2026-12-17T192731.067.webp",
+        "type": "file",
+        "md5": "42cd6a35824249759c8fbbc6cdb07127"
+    },
+    {
+        "path": "/media/posts/22/i-2026-12-17T192735.816.webp",
+        "type": "file",
+        "md5": "01f82de4b962975b1e3a3d87cea8dd3d"
+    },
+    {
+        "path": "media/posts/22/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/22/responsive/i-2026-12-17T192731.067-lg.webp",
+        "type": "file",
+        "md5": "f3d472a5266e77504358782a74ad4264"
+    },
+    {
+        "path": "/media/posts/22/responsive/i-2026-12-17T192731.067-md.webp",
+        "type": "file",
+        "md5": "f3d472a5266e77504358782a74ad4264"
+    },
+    {
+        "path": "/media/posts/22/responsive/i-2026-12-17T192731.067-sm.webp",
+        "type": "file",
+        "md5": "f3d472a5266e77504358782a74ad4264"
+    },
+    {
+        "path": "/media/posts/22/responsive/i-2026-12-17T192731.067-xs.webp",
+        "type": "file",
+        "md5": "f3d472a5266e77504358782a74ad4264"
+    },
+    {
+        "path": "/media/posts/22/responsive/i-2026-12-17T192735.816-md.webp",
+        "type": "file",
+        "md5": "f520e6f48229a1b16ed5d810e583c4c0"
+    },
+    {
+        "path": "/media/posts/22/responsive/i-2026-12-17T192735.816-sm.webp",
+        "type": "file",
+        "md5": "f520e6f48229a1b16ed5d810e583c4c0"
+    },
+    {
+        "path": "/media/posts/22/responsive/i-2026-12-17T192735.816-xs.webp",
+        "type": "file",
+        "md5": "fe73642ed52fcb8941d888535103c03b"
+    },
+    {
+        "path": "media/posts/23",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/23/i-2026-12-17T193049.603.webp",
+        "type": "file",
+        "md5": "5d3480e4834b6e1a075b3f1176b8b918"
+    },
+    {
+        "path": "/media/posts/23/i-2026-12-17T193053.813.webp",
+        "type": "file",
+        "md5": "1d8da2d391b4ac58b2419edc6dec88d2"
+    },
+    {
+        "path": "media/posts/23/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/23/responsive/i-2026-12-17T193049.603-md.webp",
+        "type": "file",
+        "md5": "6a2abb5cc7f6984bc0596e94d6e3a62e"
+    },
+    {
+        "path": "/media/posts/23/responsive/i-2026-12-17T193049.603-sm.webp",
+        "type": "file",
+        "md5": "6a2abb5cc7f6984bc0596e94d6e3a62e"
+    },
+    {
+        "path": "/media/posts/23/responsive/i-2026-12-17T193049.603-xs.webp",
+        "type": "file",
+        "md5": "6b336b61753070ac03245efc74d64f71"
+    },
+    {
+        "path": "/media/posts/23/responsive/i-2026-12-17T193053.813-lg.webp",
+        "type": "file",
+        "md5": "de672a6f063f3b2feb835db4dd7004f8"
+    },
+    {
+        "path": "/media/posts/23/responsive/i-2026-12-17T193053.813-md.webp",
+        "type": "file",
+        "md5": "de672a6f063f3b2feb835db4dd7004f8"
+    },
+    {
+        "path": "/media/posts/23/responsive/i-2026-12-17T193053.813-sm.webp",
+        "type": "file",
+        "md5": "de672a6f063f3b2feb835db4dd7004f8"
+    },
+    {
+        "path": "/media/posts/23/responsive/i-2026-12-17T193053.813-xs.webp",
+        "type": "file",
+        "md5": "ef04cb6b2af4610fd60235f726e3c9bb"
+    },
+    {
+        "path": "media/posts/24",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/24/i-2026-12-17T193320.233.webp",
+        "type": "file",
+        "md5": "464283080d106122aeb67494440673f1"
+    },
+    {
+        "path": "/media/posts/24/i-2026-12-17T193325.201.webp",
+        "type": "file",
+        "md5": "370cce11321befca65b3a7b6ff989c02"
+    },
+    {
+        "path": "media/posts/24/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/24/responsive/i-2026-12-17T193320.233-lg.webp",
+        "type": "file",
+        "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
+    },
+    {
+        "path": "/media/posts/24/responsive/i-2026-12-17T193320.233-md.webp",
+        "type": "file",
+        "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
+    },
+    {
+        "path": "/media/posts/24/responsive/i-2026-12-17T193320.233-sm.webp",
+        "type": "file",
+        "md5": "e7f5d8ab8642bc6f05fc40f7991c2fe9"
+    },
+    {
+        "path": "/media/posts/24/responsive/i-2026-12-17T193320.233-xs.webp",
+        "type": "file",
+        "md5": "670f2f6bc20867013199518350865d6f"
+    },
+    {
+        "path": "/media/posts/24/responsive/i-2026-12-17T193325.201-md.webp",
+        "type": "file",
+        "md5": "212e620d48ae58da49fa60fd34bfcd25"
+    },
+    {
+        "path": "/media/posts/24/responsive/i-2026-12-17T193325.201-sm.webp",
+        "type": "file",
+        "md5": "212e620d48ae58da49fa60fd34bfcd25"
+    },
+    {
+        "path": "/media/posts/24/responsive/i-2026-12-17T193325.201-xs.webp",
+        "type": "file",
+        "md5": "792a1afb73feb437750ff5137a4bf51c"
+    },
+    {
+        "path": "media/posts/25",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/25/i-2026-12-17T193544.218.webp",
+        "type": "file",
+        "md5": "83772e6920f68d1b5c6128573c9171b9"
+    },
+    {
+        "path": "/media/posts/25/i-2026-12-17T193548.377.webp",
+        "type": "file",
+        "md5": "d544def96f91e8089712e8b166d79d12"
+    },
+    {
+        "path": "media/posts/25/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/25/responsive/i-2026-12-17T193544.218-md.webp",
+        "type": "file",
+        "md5": "8fb508964b4453c3650c85fb8ade5496"
+    },
+    {
+        "path": "/media/posts/25/responsive/i-2026-12-17T193544.218-sm.webp",
+        "type": "file",
+        "md5": "8fb508964b4453c3650c85fb8ade5496"
+    },
+    {
+        "path": "/media/posts/25/responsive/i-2026-12-17T193544.218-xs.webp",
+        "type": "file",
+        "md5": "982c658ff2ca79f0f94d5ca4567ec372"
+    },
+    {
+        "path": "/media/posts/25/responsive/i-2026-12-17T193548.377-lg.webp",
+        "type": "file",
+        "md5": "9738db981aa1ed90fd7a2d39e2d0bb54"
+    },
+    {
+        "path": "/media/posts/25/responsive/i-2026-12-17T193548.377-md.webp",
+        "type": "file",
+        "md5": "9738db981aa1ed90fd7a2d39e2d0bb54"
+    },
+    {
+        "path": "/media/posts/25/responsive/i-2026-12-17T193548.377-sm.webp",
+        "type": "file",
+        "md5": "9738db981aa1ed90fd7a2d39e2d0bb54"
+    },
+    {
+        "path": "/media/posts/25/responsive/i-2026-12-17T193548.377-xs.webp",
+        "type": "file",
+        "md5": "1ef9bb854aa543e039db0c5b0aa3a7e5"
+    },
+    {
+        "path": "media/posts/26",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/26/i-2026-12-17T193909.204-2.webp",
+        "type": "file",
+        "md5": "602d708e76854bbcf794f43ef7218de5"
+    },
+    {
+        "path": "/media/posts/26/i-2026-12-17T193914.584.webp",
+        "type": "file",
+        "md5": "3e4101470b963cc58a334dd680bf3fae"
+    },
+    {
+        "path": "media/posts/26/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/26/responsive/i-2026-12-17T193909.204-2-md.webp",
+        "type": "file",
+        "md5": "93b44bf3f95ecab73c32ee223ae4b08d"
+    },
+    {
+        "path": "/media/posts/26/responsive/i-2026-12-17T193909.204-2-sm.webp",
+        "type": "file",
+        "md5": "93b44bf3f95ecab73c32ee223ae4b08d"
+    },
+    {
+        "path": "/media/posts/26/responsive/i-2026-12-17T193909.204-2-xs.webp",
+        "type": "file",
+        "md5": "f4c07e060a7b62f4a4fb41de212fe75e"
+    },
+    {
+        "path": "/media/posts/26/responsive/i-2026-12-17T193914.584-lg.webp",
+        "type": "file",
+        "md5": "ae52024a091f67acf5992215b7930cfc"
+    },
+    {
+        "path": "/media/posts/26/responsive/i-2026-12-17T193914.584-md.webp",
+        "type": "file",
+        "md5": "ae52024a091f67acf5992215b7930cfc"
+    },
+    {
+        "path": "/media/posts/26/responsive/i-2026-12-17T193914.584-sm.webp",
+        "type": "file",
+        "md5": "ae52024a091f67acf5992215b7930cfc"
+    },
+    {
+        "path": "/media/posts/26/responsive/i-2026-12-17T193914.584-xs.webp",
+        "type": "file",
+        "md5": "1379683b3c6d54692e8775ce9e67953d"
+    },
+    {
+        "path": "media/posts/27",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/27/i-2026-12-17T194323.592.webp",
+        "type": "file",
+        "md5": "c1c908841767c8b384a1de4f89718153"
+    },
+    {
+        "path": "/media/posts/27/i-2026-12-17T194329.438.webp",
+        "type": "file",
+        "md5": "38ab9c3ff1aec75e23f69d33d0f314b6"
+    },
+    {
+        "path": "media/posts/27/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/27/responsive/i-2026-12-17T194323.592-lg.webp",
+        "type": "file",
+        "md5": "e759c832a82fb49de4c023aff85eb28d"
+    },
+    {
+        "path": "/media/posts/27/responsive/i-2026-12-17T194323.592-md.webp",
+        "type": "file",
+        "md5": "e759c832a82fb49de4c023aff85eb28d"
+    },
+    {
+        "path": "/media/posts/27/responsive/i-2026-12-17T194323.592-sm.webp",
+        "type": "file",
+        "md5": "e759c832a82fb49de4c023aff85eb28d"
+    },
+    {
+        "path": "/media/posts/27/responsive/i-2026-12-17T194323.592-xs.webp",
+        "type": "file",
+        "md5": "d92521590e6a2d919dd0d9859a92ae65"
+    },
+    {
+        "path": "/media/posts/27/responsive/i-2026-12-17T194329.438-md.webp",
+        "type": "file",
+        "md5": "21feec60dad70d2932bc388b08636e47"
+    },
+    {
+        "path": "/media/posts/27/responsive/i-2026-12-17T194329.438-sm.webp",
+        "type": "file",
+        "md5": "21feec60dad70d2932bc388b08636e47"
+    },
+    {
+        "path": "/media/posts/27/responsive/i-2026-12-17T194329.438-xs.webp",
+        "type": "file",
+        "md5": "79db0ff0bbef95f1bed28a956cc310ab"
+    },
+    {
+        "path": "media/posts/28",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/28/i-2026-12-17T194555.938.webp",
+        "type": "file",
+        "md5": "a1f22428455f91e2dab45603d16f12ab"
+    },
+    {
+        "path": "/media/posts/28/i-2026-12-17T194601.727.webp",
+        "type": "file",
+        "md5": "327ae497f42fe40b735eb4edb4df8dd3"
+    },
+    {
+        "path": "media/posts/28/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/28/responsive/i-2026-12-17T194555.938-md.webp",
+        "type": "file",
+        "md5": "9b3def817a343125784c956f3dc0a35f"
+    },
+    {
+        "path": "/media/posts/28/responsive/i-2026-12-17T194555.938-sm.webp",
+        "type": "file",
+        "md5": "9b3def817a343125784c956f3dc0a35f"
+    },
+    {
+        "path": "/media/posts/28/responsive/i-2026-12-17T194555.938-xs.webp",
+        "type": "file",
+        "md5": "9b3def817a343125784c956f3dc0a35f"
+    },
+    {
+        "path": "/media/posts/28/responsive/i-2026-12-17T194601.727-lg.webp",
+        "type": "file",
+        "md5": "21e4174d1ebdad03075237a199bb00dd"
+    },
+    {
+        "path": "/media/posts/28/responsive/i-2026-12-17T194601.727-md.webp",
+        "type": "file",
+        "md5": "21e4174d1ebdad03075237a199bb00dd"
+    },
+    {
+        "path": "/media/posts/28/responsive/i-2026-12-17T194601.727-sm.webp",
+        "type": "file",
+        "md5": "21e4174d1ebdad03075237a199bb00dd"
+    },
+    {
+        "path": "/media/posts/28/responsive/i-2026-12-17T194601.727-xs.webp",
+        "type": "file",
+        "md5": "7591499a0b3b389eb6567b38d6f3fa3a"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -1225,6 +1935,21 @@
         "md5": "be26bb7f157fa41ac6809d668d82311f"
     },
     {
+        "path": "page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/2/index.html",
+        "type": "file",
+        "md5": "1d925a240e30dee656d510f4cf1b998c"
+    },
+    {
         "path": "privacy-policy.html",
         "type": "file",
         "md5": "a470ab82fe2809351f809420425cf424"
@@ -1237,7 +1962,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "1bef3a28cdb24d436c6c301dab76c9f9"
+        "md5": "9f1d0b4b63c6f1666825e51c006bbcab"
     },
     {
         "path": "sitemap.xsl",
@@ -1245,9 +1970,14 @@
         "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
     },
     {
+        "path": "solid-wood-executive-desks-premium-office-furniture-for-professional-and-elegant-workspaces.html",
+        "type": "file",
+        "md5": "2a645fde7693a0bf60165bc94fa0a060"
+    },
+    {
         "path": "solid-wood-executive-desks-timeless-elegance-and-professional-functionality-for-modern-offices.html",
         "type": "file",
-        "md5": "3e00e0661c78b47a38e1383935b93657"
+        "md5": "b75b3b31993da3be39ff855e47d71734"
     },
     {
         "path": "tags",
@@ -1262,7 +1992,7 @@
     {
         "path": "/tags/brass-hardware-library-ladders/index.html",
         "type": "file",
-        "md5": "354235835613b90c6526ee6f31a036e2"
+        "md5": "cfffb50863c5f7008f717e2a58280d09"
     },
     {
         "path": "tags/executive-study-desks",
@@ -1272,7 +2002,7 @@
     {
         "path": "/tags/executive-study-desks/index.html",
         "type": "file",
-        "md5": "f692987276f403c8e716ab42bb080847"
+        "md5": "52e116b1cd7d568c9e058833c448c0c0"
     },
     {
         "path": "tags/glass-door-wooden-bookcases",
@@ -1282,7 +2012,7 @@
     {
         "path": "/tags/glass-door-wooden-bookcases/index.html",
         "type": "file",
-        "md5": "a7303bc121e2348cd35dfa15dffd82f0"
+        "md5": "5dfff59ef57d2ab0a5e4b51102837479"
     },
     {
         "path": "tags/heavy-wooden-bookcases",
@@ -1292,7 +2022,7 @@
     {
         "path": "/tags/heavy-wooden-bookcases/index.html",
         "type": "file",
-        "md5": "f91832af177911cfdb069bf2c3fac417"
+        "md5": "4c4d793e27d2c585d0c407e52bef052b"
     },
     {
         "path": "tags/high-back-wingback-reading-chairs",
@@ -1302,12 +2032,12 @@
     {
         "path": "/tags/high-back-wingback-reading-chairs/index.html",
         "type": "file",
-        "md5": "665078226bd9ae712ada4c9ff7a4362e"
+        "md5": "7319c26027f08a9156cf2496c10c6371"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "c1d8dd123df52c0da40f118a1ba58b22"
+        "md5": "abfdec80f42f8026a1d5cc5df7cbdcea"
     },
     {
         "path": "tags/leather-reading-armchairs",
@@ -1317,7 +2047,7 @@
     {
         "path": "/tags/leather-reading-armchairs/index.html",
         "type": "file",
-        "md5": "5d2527e3cbe87facbf447d89e05a7235"
+        "md5": "ab2c54e5c1b2523b2c1d8ccb2d6e7cb4"
     },
     {
         "path": "tags/leather-top-study-desks",
@@ -1327,7 +2057,7 @@
     {
         "path": "/tags/leather-top-study-desks/index.html",
         "type": "file",
-        "md5": "e577a7f981b0311ebe0e21f9e7010fe3"
+        "md5": "f708af2b4b0036d9a34796491f6e1784"
     },
     {
         "path": "tags/library-rolling-ladders",
@@ -1337,7 +2067,7 @@
     {
         "path": "/tags/library-rolling-ladders/index.html",
         "type": "file",
-        "md5": "9c8206f09d10a44533bd684883e4d52f"
+        "md5": "dd053970b0ddddc87090e2cde2a421c5"
     },
     {
         "path": "tags/loft-sliding-ladders",
@@ -1347,7 +2077,7 @@
     {
         "path": "/tags/loft-sliding-ladders/index.html",
         "type": "file",
-        "md5": "93dfabf3f016ea1f8554612a007f03ad"
+        "md5": "4d6d602b7e8c5cadb4a5c6829b4a526e"
     },
     {
         "path": "tags/massive-oak-bookcases",
@@ -1357,7 +2087,7 @@
     {
         "path": "/tags/massive-oak-bookcases/index.html",
         "type": "file",
-        "md5": "2c1183418f37d79e5d0344e0f47dd932"
+        "md5": "651e38f446431c0e34387d8aa8cd9c48"
     },
     {
         "path": "tags/reading-room-armchairs",
@@ -1367,7 +2097,7 @@
     {
         "path": "/tags/reading-room-armchairs/index.html",
         "type": "file",
-        "md5": "76f138626cf84c7558b0fc36fdaa216d"
+        "md5": "389398275330aab3946be3663ba73e10"
     },
     {
         "path": "tags/solid-wood-executive-desks",
@@ -1377,7 +2107,7 @@
     {
         "path": "/tags/solid-wood-executive-desks/index.html",
         "type": "file",
-        "md5": "f7fedf45775220054f8be718edb55faa"
+        "md5": "48f0930fa3e0d6296b1bff9e3c6be63d"
     },
     {
         "path": "tags/tall-library-book-shelves",
@@ -1387,7 +2117,7 @@
     {
         "path": "/tags/tall-library-book-shelves/index.html",
         "type": "file",
-        "md5": "e9712b50b6ffe4ac5c593106fb8026a9"
+        "md5": "4b91249730e0a74bde25db94cc1fb835"
     },
     {
         "path": "tags/traditional-home-office-desks",
@@ -1397,7 +2127,7 @@
     {
         "path": "/tags/traditional-home-office-desks/index.html",
         "type": "file",
-        "md5": "795555d132316e94aec96234fe945033"
+        "md5": "c17e2711f5c9521a25e07d7f55bfd6c7"
     },
     {
         "path": "tags/tufted-library-club-chairs",
@@ -1407,7 +2137,7 @@
     {
         "path": "/tags/tufted-library-club-chairs/index.html",
         "type": "file",
-        "md5": "0091422ccfdebfee24f75a150e1cfc26"
+        "md5": "86e1c520d49156aa7a11afb5402127e8"
     },
     {
         "path": "tags/wooden-library-rolling-ladders",
@@ -1417,31 +2147,51 @@
     {
         "path": "/tags/wooden-library-rolling-ladders/index.html",
         "type": "file",
-        "md5": "cfc172913781ee8baaaf7f7969736f90"
+        "md5": "6ef7c8f64b1e3adbe467f3b2b29f76b3"
+    },
+    {
+        "path": "tall-library-book-shelves-elegant-vertical-storage-and-functional-book-organization.html",
+        "type": "file",
+        "md5": "62e595763f65faa6ac94faab83a9ef58"
     },
     {
         "path": "tall-library-book-shelves-maximizing-vertical-storage-with-timeless-style-and-practical-design.html",
         "type": "file",
-        "md5": "6a0d88117011ef117f2a0433d203f9dd"
+        "md5": "aa53469263c8b5181c81861cc57be362"
+    },
+    {
+        "path": "traditional-home-office-desks-classic-wooden-furniture-for-elegant-and-functional-workspaces.html",
+        "type": "file",
+        "md5": "ae4d47995e05c487d62bcc70ae66c2e0"
     },
     {
         "path": "traditional-home-office-desks-timeless-style-for-an-elegant-and-functional-workspace.html",
         "type": "file",
-        "md5": "6fa01393366a60ecc0fe86d9530f13b5"
+        "md5": "eae0654eca5bb0b41b99072c2c84025a"
     },
     {
         "path": "tufted-library-club-chairs-classic-elegance-and-comfortable-seating-for-refined-reading-spaces.html",
         "type": "file",
-        "md5": "dfd748cc48d47519cee1260ad7b42525"
+        "md5": "30f31da53d19d503c4619c29f39d4833"
+    },
+    {
+        "path": "tufted-library-club-chairs-classic-upholstered-seating-for-elegant-reading-rooms.html",
+        "type": "file",
+        "md5": "46ed7b9a71a69428acc750325cd32dbc"
     },
     {
         "path": "wooden-library-rolling-ladders-classic-style-and-practical-access-for-home-libraries.html",
         "type": "file",
-        "md5": "a19e0f243f96af38f239ef21d0e5e4b2"
+        "md5": "c90780e093e200a347aa31e7c517684f"
     },
     {
         "path": "wooden-library-rolling-ladders-combining-timeless-craftsmanship-with-practical-library-access.html",
         "type": "file",
-        "md5": "6de37bc4d22cdae871317ba427e64310"
+        "md5": "7ffdd60f5494caf841aeb51abd5524d9"
+    },
+    {
+        "path": "wooden-library-rolling-ladders-elegant-wooden-access-solutions-for-functional-and-timeless-home-libraries.html",
+        "type": "file",
+        "md5": "7683f8d488763c3b4427f0c414a402f9"
     }
 ]
