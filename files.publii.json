@@ -97,7 +97,7 @@
     {
         "path": "/authors/jorge-s-joyner/index.html",
         "type": "file",
-        "md5": "9d0be27f80a2d8afd7f3a7d92a93053a"
+        "md5": "e09f7ac6b393cd3f57b519215f995226"
     },
     {
         "path": "authors/jorge-s-joyner/page",
@@ -112,7 +112,7 @@
     {
         "path": "/authors/jorge-s-joyner/page/2/index.html",
         "type": "file",
-        "md5": "a7ea222ec2b00a9e3e0af5329f95df9a"
+        "md5": "27d55d2bb6fe1ae785ea6413460493b0"
     },
     {
         "path": "brass-hardware-library-ladders-elegant-details-and-reliable-functionality-for-timeless-libraries.html",
@@ -132,17 +132,17 @@
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "7a59c1eeca919ded584f6867bfbd1e3a"
+        "md5": "6633bd3d16dbda9bac4cc75f1c59b25a"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "b79c994e30c5d3bb070cdb7bb98c19c0"
+        "md5": "060f9c707380c386c3044cecda5f894e"
     },
     {
         "path": "glass-door-wooden-bookcases-elegant-book-storage-with-timeless-protection-and-style.html",
         "type": "file",
-        "md5": "21610ee2e19dab49bba32da96a565369"
+        "md5": "4fb614c11df8c8dfb48d9103eecb1547"
     },
     {
         "path": "glass-door-wooden-bookcases-elegant-storage-and-timeless-protection-for-home-libraries.html",
@@ -162,7 +162,7 @@
     {
         "path": "index.html",
         "type": "file",
-        "md5": "7fcd4f638388d9f2330c22d039f6d230"
+        "md5": "27f683430884ea279f3c1fd5d1fc09dd"
     },
     {
         "path": "leather-reading-armchairs-elegant-and-comfortable-seating-for-refined-reading-spaces.html",
@@ -1410,6 +1410,41 @@
         "md5": "7591499a0b3b389eb6567b38d6f3fa3a"
     },
     {
+        "path": "media/posts/29",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/29/792c47533bf9dc56b14a3197d4d6da53.png",
+        "type": "file",
+        "md5": "695507cca10c0537201a3d56fe855011"
+    },
+    {
+        "path": "media/posts/29/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/29/responsive/792c47533bf9dc56b14a3197d4d6da53-lg.png",
+        "type": "file",
+        "md5": "e05c53297b39863f5f095b79996193a8"
+    },
+    {
+        "path": "/media/posts/29/responsive/792c47533bf9dc56b14a3197d4d6da53-md.png",
+        "type": "file",
+        "md5": "e917761f49d7135e1edb2d3b7a5a0e67"
+    },
+    {
+        "path": "/media/posts/29/responsive/792c47533bf9dc56b14a3197d4d6da53-sm.png",
+        "type": "file",
+        "md5": "9bbe34d4a8d12509be1f202ecadb9b88"
+    },
+    {
+        "path": "/media/posts/29/responsive/792c47533bf9dc56b14a3197d4d6da53-xs.png",
+        "type": "file",
+        "md5": "97a4513c8d2a69ae33741d89eabc219e"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -1947,7 +1982,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "1d925a240e30dee656d510f4cf1b998c"
+        "md5": "214c5478448969a23b8c93b3a9c51c27"
     },
     {
         "path": "privacy-policy.html",
@@ -1962,7 +1997,7 @@
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "9f1d0b4b63c6f1666825e51c006bbcab"
+        "md5": "73574787de8595fed73e360d38d92ff3"
     },
     {
         "path": "sitemap.xsl",
@@ -2178,6 +2213,11 @@
         "path": "tufted-library-club-chairs-classic-upholstered-seating-for-elegant-reading-rooms.html",
         "type": "file",
         "md5": "46ed7b9a71a69428acc750325cd32dbc"
+    },
+    {
+        "path": "victorian-sofas-and-parlors-your-questions-on-comfort-upholstery-and-room-layout.html",
+        "type": "file",
+        "md5": "8bfaf07b2f8221073c6df49e9d3fba60"
     },
     {
         "path": "wooden-library-rolling-ladders-classic-style-and-practical-access-for-home-libraries.html",
